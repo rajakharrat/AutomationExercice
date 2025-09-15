@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3 (Python 3.13.4 on win32)" generated="2025-09-15T11:03:26.147199" rpa="false" schemaversion="5">
+<suite id="s1" name="VerificationNavigationTest" source="C:\Users\r.kharrat\PycharmProjects\PythonProject\AutomationExercice\Tests\VerificationNavigationTest.robot">
+<kw name="Ouverture Navigateur" owner="ConnexionNavigateur" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T11:03:26.396458" level="INFO">Opening browser 'chrome' to base url 'https://automationexercise.com/'.</msg>
+<msg time="2025-09-15T11:03:26.548161" level="WARN">The chromedriver version (139.0.7258.5) detected in PATH at C:\Users\r.kharrat\AppData\Local\Programs\Python\Python313\Scripts\chromedriver.exe might not be compatible with the detected chrome version (140.0.7339.128); currently, chromedriver 140.0.7339.82 is recommended for chrome 140.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T11:03:26.396254" elapsed="4.192800"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T11:03:30.589263" elapsed="0.049592"/>
+</kw>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<status status="PASS" start="2025-09-15T11:03:26.395671" elapsed="4.243484"/>
+</kw>
+<test id="s1-t1" name="Verification Boutton UP" line="13">
+<kw name="Set Screenshot Directory" owner="SeleniumLibrary">
+<arg>${TEMPDIR}</arg>
+<doc>Sets the directory for captured screenshots.</doc>
+<status status="PASS" start="2025-09-15T11:03:30.639899" elapsed="0.000379"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//button[contains(., "Autoriser")]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T11:03:30.640749" elapsed="0.060059"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T11:03:30.701381" level="INFO">Clicking button 'xpath=//button[contains(., "Autoriser")]'.</msg>
+<arg>xpath=//button[contains(., "Autoriser")]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T11:03:30.701156" elapsed="0.216393"/>
+</kw>
+<kw name="Verification boutton UP" owner="VerificationNavigation">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${INPUT_ASSERT_HOME}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T11:03:30.918377" elapsed="0.025644"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${INPUT_AVERIFIER}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-09-15T11:03:30.944200" elapsed="0.293807"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${INPUT_UP}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.238168" elapsed="0.014387"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T11:03:31.252921" level="INFO">Clicking element '//i[@class='fa fa-angle-up']'.</msg>
+<arg>${INPUT_UP}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.252721" elapsed="0.043483"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${INPUT_ASSERT_TEXT_UP}</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.296364" elapsed="0.009061"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-09-15T11:03:31.305810" level="INFO">Texte bien affiché</msg>
+<arg>Texte bien affiché</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.305620" elapsed="0.000236"/>
+</kw>
+<status status="PASS" start="2025-09-15T11:03:30.918019" elapsed="0.387908"/>
+</kw>
+<kw name="Scroll sans Boutton" owner="VerificationNavigation">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${INPUT_ASSERT_HOME}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.306370" elapsed="0.008872"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${INPUT_AVERIFIER}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.315398" elapsed="0.284024"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${INPUT_ASSERT_TEXT_UP}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.599597" elapsed="0.280403"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-09-15T11:03:31.880268" level="INFO">tu es bien en haut de la page</msg>
+<arg>tu es bien en haut de la page</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.880153" elapsed="0.000159"/>
+</kw>
+<status status="PASS" start="2025-09-15T11:03:31.306155" elapsed="0.574435"/>
+</kw>
+<tag>SANITY</tag>
+<status status="PASS" start="2025-09-15T11:03:30.639269" elapsed="1.241528"/>
+</test>
+<kw name="Fermeture Navigateur" owner="ConnexionNavigateur" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-15T11:03:31.881601" elapsed="2.241443"/>
+</kw>
+<status status="PASS" start="2025-09-15T11:03:31.881436" elapsed="2.241739"/>
+</kw>
+<doc>Test case 25/26: Srolling du bas en haut</doc>
+<status status="PASS" start="2025-09-15T11:03:26.148351" elapsed="7.974884"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">SANITY</stat>
+</tag>
+<suite>
+<stat name="VerificationNavigationTest" id="s1" pass="1" fail="0" skip="0">VerificationNavigationTest</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-15T11:03:26.548161" level="WARN">The chromedriver version (139.0.7258.5) detected in PATH at C:\Users\r.kharrat\AppData\Local\Programs\Python\Python313\Scripts\chromedriver.exe might not be compatible with the detected chrome version (140.0.7339.128); currently, chromedriver 140.0.7339.82 is recommended for chrome 140.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>
